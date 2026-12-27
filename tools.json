@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Nodes per view",
+  "unit": "nodes",
+  "fields": [
+   {
+    "label": "Total nodes",
+    "default": 48.0
+   },
+   {
+    "label": "Views",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Edges per node",
+  "unit": "edges",
+  "fields": [
+   {
+    "label": "Edges",
+    "default": 72.0
+   },
+   {
+    "label": "Nodes",
+    "default": 48.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Diagram width",
+  "unit": "px",
+  "fields": [
+   {
+    "label": "Columns",
+    "default": 6.0
+   },
+   {
+    "label": "Column px",
+    "default": 190.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Diagram height",
+  "unit": "px",
+  "fields": [
+   {
+    "label": "Rows",
+    "default": 5.0
+   },
+   {
+    "label": "Row px",
+    "default": 120.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Label words total",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Labels",
+    "default": 36.0
+   },
+   {
+    "label": "Words each",
+    "default": 3.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Crossing reduction",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Crossings before",
+    "default": 26.0
+   },
+   {
+    "label": "Crossings after",
+    "default": 9.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Slide fit scale",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Diagram px",
+    "default": 1500.0
+   },
+   {
+    "label": "Slide px",
+    "default": 1200.0
+   }
+  ],
+  "expr": "b/a*100"
+ },
+ {
+  "name": "Legend items",
+  "unit": "items",
+  "fields": [
+   {
+    "label": "Shapes",
+    "default": 5.0
+   },
+   {
+    "label": "Colours",
+    "default": 4.0
+   }
+  ],
+  "expr": "a+b"
+ },
+ {
+  "name": "Flow steps timed",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Steps",
+    "default": 14.0
+   },
+   {
+    "label": "Minutes each",
+    "default": 2.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Export file estimate",
+  "unit": "KB",
+  "fields": [
+   {
+    "label": "Nodes",
+    "default": 48.0
+   },
+   {
+    "label": "KB per node",
+    "default": 2.4
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Readability score",
+  "unit": "/100",
+  "fields": [
+   {
+    "label": "Nodes",
+    "default": 34.0
+   },
+   {
+    "label": "Max nodes",
+    "default": 60.0
+   }
+  ],
+  "expr": "(b-a)/b*100"
+ },
+ {
+  "name": "Review rounds",
+  "unit": "rounds",
+  "fields": [
+   {
+    "label": "Stakeholders",
+    "default": 6.0
+   },
+   {
+    "label": "Comments each",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b/8"
+ }
+]
